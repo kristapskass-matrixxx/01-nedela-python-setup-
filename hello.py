@@ -1,1 +1,5 @@
 print('Hello from VS Code')
+print('Spelejos ar savu pitonu')
+print('Lidz programmetajam man vel talu')
+print("notebook enter")
+print("hello from terminal") 
